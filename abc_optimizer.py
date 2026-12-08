@@ -366,4 +366,3 @@ if __name__ == "__main__":
         bounds=[(-5.12, 5.12), (-5.12, 5.12)],
         save_path="abc_result.png",
     )
-

@@ -8,4 +8,3 @@
 .mini-chart{height:150px;margin:4px 0 0 0;background:#f7faf7;border:1px solid #e1e9e2;border-radius:7px;padding:4px}.mini-chart #miniPlot{display:block;width:100%;height:100%}
 .application-brief{max-width:1240px;margin:-8px auto 22px;padding:17px 20px;display:flex;gap:14px;align-items:flex-start;background:#eaf4ef;border:1px solid #dcebe3;border-radius:12px}.application-icon{display:grid;place-items:center;flex:0 0 36px;height:36px;border-radius:11px;background:#d6ebe0;color:var(--green);font-size:23px}.application-kicker{font:500 9px var(--mono);letter-spacing:.12em;color:var(--green)}.application-brief h3{margin:1px 0 3px;font-size:15px}.application-brief p{margin:0;color:#65736e;font-size:11px;line-height:1.7}.application-brief>div:last-child{max-width:900px}
 .demand-dot{display:inline-block;width:9px;height:9px;margin-right:5px;border-radius:50%;background:#e8864d;border:2px solid #f4c7a5;vertical-align:-1px}
-

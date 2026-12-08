@@ -69,4 +69,3 @@ $('#helpBtn').addEventListener('click',()=>$('#helpDialog').showModal());$('#cop
 $('#foodCount').addEventListener('input',()=>$('#sourceCountBadge').textContent=`${$('#foodCount').value} 个蜜源`);
 buildCode();syncLabels();$('#sourceCountBadge').textContent=`${$('#foodCount').value} 个蜜源`;generate();renderWalk();render();
 })();
-
