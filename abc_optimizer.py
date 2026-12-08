@@ -1,6 +1,6 @@
 """面向连续函数最小化的人工蜂群算法（Artificial Bee Colony, ABC）。
 
-只使用 Python 标准库，可独立运行。示例会用 ABC 搜索二维 Rastrigin 函数的最小值。
+算法核心使用 Python 标准库；运行内置绘图示例还需要安装 matplotlib。示例会用 ABC 搜索二维 Rastrigin 函数的最小值。
 """
 
 from __future__ import annotations
